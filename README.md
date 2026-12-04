@@ -1,6 +1,6 @@
 # DokuWiki plugin "html5sandbox": HTML5 Sandbox
 
-Refere to [https://www.dokuwiki.org/plugin:html5sandbox] for detailed information.
+Refere to (https://www.dokuwiki.org/plugin:html5sandbox) for detailed information.
 
 Securely embeds **HTML5 content** (e.g. animations) and **SCORM packages** in wiki pages.
 
