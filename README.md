@@ -1,6 +1,6 @@
 # DokuWiki plugin "html5sandbox": HTML5 Sandbox
 
-Refere to (https://www.dokuwiki.org/plugin:html5sandbox) for detailed information.
+Refere to https://www.dokuwiki.org/plugin:html5sandbox for detailed information.
 
 Securely embeds **HTML5 content** (e.g. animations) and **SCORM packages** in wiki pages.
 
@@ -48,8 +48,7 @@ The older syntax `{{scorm>…}}` keeps working.
 
 ## Installation
 
-1. **Subdomain** `ac.example.com` (ac = additional content): point it to the server with a DNS A record (not a redirect!) and set up a web server without PHP. Templates for Apache, nginx and Docker are described on the plugin site on dokuwiki.org: [https://www.dokuwiki.org/plugin:html5sandbox]
-(https://www.dokuwiki.org/plugin:html5sandbox)
+1. **Subdomain** `ac.example.com` (ac = additional content): point it to the server with a DNS A record (not a redirect!) and set up a web server without PHP. Templates for Apache, nginx and Docker are described on the plugin site on dokuwiki.org: https://www.dokuwiki.org/plugin:html5sandbox
 2. **Content directory:** create it, e.g. `/var/www/additional_content`, owned by `www-data`.
 3. **Plugin:** copy the folder `html5sandbox` to `lib/plugins/html5sandbox/`.
 4. **PHP limits:** raise `upload_max_filesize`, `post_max_size` and `max_execution_time`.
