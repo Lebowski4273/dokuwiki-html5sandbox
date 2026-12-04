@@ -1,0 +1,198 @@
+/* DokuWiki plugin html5sandbox */
+
+.plugin_html5sandbox {
+    margin: 0 0 1.4em 0;
+}
+
+.plugin_html5sandbox_frame {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.plugin_html5sandbox_frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.plugin_html5sandbox_bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: .3em;
+    font-size: 90%;
+}
+
+.plugin_html5sandbox [hidden] {
+    display: none !important;
+}
+
+/* real fullscreen */
+.plugin_html5sandbox:fullscreen {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: .3em;
+    background: #fff;
+}
+.plugin_html5sandbox:fullscreen .plugin_html5sandbox_frame {
+    flex: 1 1 auto;
+    height: auto !important;
+    border: 0;
+}
+.plugin_html5sandbox:-webkit-full-screen {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: .3em;
+    background: #fff;
+}
+.plugin_html5sandbox:-webkit-full-screen .plugin_html5sandbox_frame {
+    flex: 1 1 auto;
+    height: auto !important;
+    border: 0;
+}
+
+/* fallback when the browser has no element fullscreen */
+.plugin_html5sandbox.plugin_html5sandbox_max {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: .3em;
+    background: #fff;
+}
+.plugin_html5sandbox.plugin_html5sandbox_max .plugin_html5sandbox_frame {
+    flex: 1 1 auto;
+    height: auto !important;
+    border: 0;
+}
+html.plugin_html5sandbox_noscroll,
+html.plugin_html5sandbox_noscroll body {
+    overflow: hidden;
+}
+
+.plugin_html5sandbox_error {
+    margin: 0 0 1.4em 0;
+    padding: .5em .8em;
+    border: 1px solid #d9534f;
+    background: #f2dede;
+    color: #a94442;
+}
+
+/* admin page */
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks li {
+    margin: .2em 0;
+    padding: .2em .5em;
+    border-left: 4px solid #999;
+}
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks li.ok { border-left-color: #5cb85c; }
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks li.warn { border-left-color: #f0ad4e; }
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks li.error { border-left-color: #d9534f; background: #f2dede; }
+.plugin_html5sandbox_admin .plugin_html5sandbox_checks li.info { border-left-color: #5bc0de; }
+
+.plugin_html5sandbox_admin form.plugin_html5sandbox_inline {
+    display: inline;
+}
+.plugin_html5sandbox_admin .plugin_html5sandbox_actions {
+    white-space: nowrap;
+}
+.plugin_html5sandbox_admin input.edit {
+    width: 20em;
+    max-width: 100%;
+}
+
+/* open in new window: button only */
+.plugin_html5sandbox_window {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .4em .8em;
+}
+.plugin_html5sandbox_window .plugin_html5sandbox_desc {
+    color: #666;
+}
+
+/* open in new window: preview card */
+.plugin_html5sandbox_card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    align-items: flex-start;
+    max-width: 44em;
+    padding: .8em;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fafafa;
+}
+.plugin_html5sandbox_thumb {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    width: 240px;
+    height: 150px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+/* load the content at 960 × 600 and scale it down to a quarter */
+.plugin_html5sandbox_thumb iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 960px;
+    height: 600px;
+    border: 0;
+    transform: scale(.25);
+    transform-origin: 0 0;
+    pointer-events: none;
+}
+/* the whole preview is clickable */
+.plugin_html5sandbox_thumb::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+.plugin_html5sandbox_thumb:hover,
+.plugin_html5sandbox_thumb:focus {
+    border-color: #337ab7;
+}
+.plugin_html5sandbox_info {
+    flex: 1 1 14em;
+    min-width: 0;
+}
+.plugin_html5sandbox_title {
+    font-weight: bold;
+    font-size: 110%;
+    margin-bottom: .3em;
+}
+.plugin_html5sandbox_card .plugin_html5sandbox_desc {
+    margin: 0 0 .6em 0;
+}
+.plugin_html5sandbox_card .plugin_html5sandbox_bar {
+    justify-content: flex-start;
+}
+.plugin_html5sandbox_admin .plugin_html5sandbox_tools {
+    margin: .5em 0 1.5em 0;
+}

@@ -1,0 +1,7 @@
+base   html5sandbox
+author Martin Schulte
+email  lebowski4273@gmail.com
+date   2026-12-04
+name   HTML5 Sandbox
+desc   Securely embeds HTML5 content (e.g. animations) and SCORM packages: isolated on a separate subdomain, embedded or opened in a new window. Display only, no results are stored.
+url    https://github.com/Lebowski4273/dokuwiki-html5sandbox
